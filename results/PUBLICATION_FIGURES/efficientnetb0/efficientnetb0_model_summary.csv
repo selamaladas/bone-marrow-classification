@@ -1,0 +1,2 @@
+Model,Display Name,Requested Epochs,Actual Epochs,Batch Size,Samples per Class,Learning Rate,Optimizer,Dropout,Data Augmentation,Batch Normalization,ImageNet Weights,Base Trainable,Fine Tune Epochs,Accuracy,Precision,Recall,F1-score,AUC
+efficientnetb0,efficientnetb0,,0,,,,,,,,,,,0.4955894145950281,0.5054878210497581,0.4955894145950281,0.4909514645767232,0.9247846612075163

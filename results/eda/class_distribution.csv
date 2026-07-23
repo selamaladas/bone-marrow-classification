@@ -1,0 +1,22 @@
+class_code,class_name,image_count,dataset_percent,expected_count,matches_expected
+ABE,Abnormal eosinophil,8,0.0047,8,True
+ART,Artefact,19630,11.4545,19630,True
+BAS,Basophil,441,0.2573,441,True
+BLA,Blast,11973,6.9865,11973,True
+EBO,Erythroblast,27395,15.9855,27395,True
+EOS,Eosinophil,5883,3.4328,5883,True
+FGC,Faggott cell,47,0.0274,47,True
+HAC,Hairy cell,409,0.2387,409,True
+KSC,Smudge cell,42,0.0245,42,True
+LYI,Immature lymphocyte,65,0.0379,65,True
+LYT,Lymphocyte,26242,15.3127,26242,True
+MMZ,Metamyelocyte,3055,1.7827,3055,True
+MON,Monocyte,4040,2.3574,4040,True
+MYB,Myelocyte,6557,3.8261,6557,True
+NGB,Band neutrophil,9968,5.8165,9968,True
+NGS,Segmented neutrophil,29424,17.1695,29424,True
+NIF,Not identifiable,3538,2.0645,3538,True
+OTH,Other cell,294,0.1716,294,True
+PEB,Proerythroblast,2740,1.5988,2740,True
+PLM,Plasma cell,7629,4.4517,7629,True
+PMO,Promyelocyte,11994,6.9987,11994,True

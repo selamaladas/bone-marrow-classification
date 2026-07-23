@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Environments
+.venv/
+.history/
+
+# Raw data & logs
+data/
+*.log
+*.pid
+
+# Old submission snapshot — superseded by the main project (different code and model)
+TESLIM_PAKETI_DOKTOR/
+
+# Experiment results — excluded by default; only curated EDA and
+# publication figures are kept for the public repo (see allowlist below).
+results/*
+!results/eda/
+!results/eda/**
+results/eda/manifest.csv
+!results/PUBLICATION_FIGURES/
+!results/PUBLICATION_FIGURES/**
+!results/FINAL_MODEL_COMPARISON.md
+
+results/2026*_model_karsilastirma/
+results/*_cross_validation/
+results/*_ablasyon_testleri/
+results/*.zip
+results/DOCTOR_GRADE_RESULTS/
+results/REAL_TRAINING_RESULTS/
+results/RESEARCH_GRADE_RESULTS/
+results/final_audit/
+results/final_evidence_logs/
+results/graphs/
+
+# Large trained model files should be stored locally or in release storage.
+models/*.keras
+models/*.h5
+models/*.onnx
+models/bm_customnet.before_best_mobilenetv2_20260521.keras
+!models/bm_customnet.keras
