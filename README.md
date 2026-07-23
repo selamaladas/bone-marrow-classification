@@ -135,7 +135,6 @@ python run_experiments.py
 ├── KAGGLE_VERI_SETI_BAGLANTISI.md
 ├── KAGGLE_VERI_SETI_BAGLANTISI_NOTEBOOK.ipynb
 ├── VERI_SETI_VE_DENEY_PLANI.md
-├── SUNUM_NOTLARI.md
 ├── models/
 │   └── bm_customnet.keras
 ├── src/
